@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صيدلية الأي حاجة</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+</head>
+<body dir="rtl">
+    <div class="Container">
+
+        <div class="Header">
+            <div class="Upper-Header">
+                <div class="Header-Text">
+                    <div class="Right-Text">
+                        <p>💊</p>
+                    </div>
+                    <div class="Left-Text">
+                        <h1>صيدلية الاي حاجة</h1>
+                        <p>نظام إدارة متقدم</p>
+                    </div>
+                </div>
+                <div class="Header-Stats">
+                    <div class="Stats">
+                        <p>👥 موضع البيع</p>
+                    </div> 
+                    <button>تسجيل دخول</button>
+                </div>
+                
+            </div>
+            <div class="Lower-Header">
+                <h2>🛒 &nbsp; البيع</h2>
+                <hr>
+            </div>  
+        </div>
+
+        <div class="Main">
+            <div class="Intractive-Side">
+                <div class="Adding-Place">
+                    <p>✏️  إضافة عناصر</p>
+                    <hr>
+                    <label for="sel-med">إختر الدواء:</label>
+                    <select name="Medicine Select" id="sel-med">
+                        <option disabled selected>--اختر الدواء--</option>
+                    </select>
+                    <label for="sel-count">الكمية:</label>
+                    <input type="number" value="1" id="sel-count">
+                    <button id="add-button">➕ إضافة للسلة</button>
+                </div>
+                <div class="Detailes">
+                    <div class="Sub-Container">
+                        <div class="Types-Num">
+                            <p>عدد الأصناف:</p>
+                            <p>0</p>
+                        </div>
+                        <hr>
+                        <div class="Total">
+                            <p>الأجمالي:</p>
+                            <p>0.00 ج.م</p>
+                        </div>
+                        <div class="Paid-Num">
+                            <p>المبلغ المدفوع   :</p>
+                            <input type="number" value="0.00">
+                        </div>
+                        <hr>
+                        <div class="Change">
+                            <p>الباقي:</p>
+                            <p>0.00 ج.م</p>
+                        </div>
+                    </div>  
+                    <button id="Accept">إتمام البيع</button>
+                    <button id="Delete">إفراغ السلة</button>
+                </div>
+            </div>
+            <div class="Detailes-Side">
+                <p>السلة الحالية:</p>
+                <hr>
+                <div class="Cart-Content">
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

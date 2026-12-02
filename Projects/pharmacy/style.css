@@ -1,0 +1,318 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Tajawal', 'Segoe UI', sans-serif;
+    outline: none;
+}
+
+body{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color: #121212;
+
+}
+
+.Container{
+    display: flex;
+    flex-direction: column;
+    border: 0px solid rgb(37, 37, 37);
+    border-radius: 15px;
+    background-color: #0F172A;
+    width: 1444px;
+    height: fit-content;
+    margin: 25px 0px 20px 0px;
+    box-shadow: -5px 10px 30px rgba(0, 0, 0, 0.07); 
+}
+
+.Header{
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.Upper-Header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #1E3F66;
+    border-radius: 15px 15px 0 0;
+    height: 110px;
+
+
+}
+
+.Header-Text{
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+    margin: 25px;
+    gap: 10px;
+}
+.Right-Text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 0.5px solid rgba(128, 128, 128, 0.376);
+    border-radius: 10px;
+    height: 60px;
+    width: 60px;
+    font-size: 40px;
+    background-color: rgba(155, 155, 155, 0.228);
+    flex-wrap: nowrap;
+}
+.Right-Text p {
+    align-self: center;
+}
+
+.Left-Text{
+    color: aliceblue;
+    height: fit-content;
+    align-self: center;
+    font-size: 15px;
+}
+
+.Left-Text p {
+    color: #9DABBB;
+}
+
+.Lower-Header{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    height: 67px;
+}
+
+.Lower-Header h2 {
+    font-size: 15px;
+    align-self: center;
+    color: #1A4CDA;
+    margin: 10px 0 10px 0;
+}
+
+.Lower-Header hr {
+    width: 100%;
+    border: none;
+    height: 3px;
+    background-color: #1A4CDA;
+    margin-top: 0px;
+}
+
+.Header-Stats{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 30px 45px 30px 45px;
+    gap: 15px;
+}
+
+.Header-Stats button{
+    padding: 10px;
+    border: 0.5px solid #9dabbb3d; 
+    border-radius: 25px;
+    background-color: rgba(75, 255, 210, 0.617);
+    width: fit-content;
+    height: fit-content;
+    font-weight: 700;
+    font-size: 14px;
+    color: white;
+    transition: 0.3s;
+    cursor: pointer;
+
+}
+.Header-Stats button:hover{
+    border: 0.5px solid #9dabbb28;
+    transform: scale(1.03);
+    box-shadow: 0 0 15px rgba(193, 191, 191, 0.372);
+}
+.Stats{
+    padding: 10px;
+    border: 0.5px solid #9dabbb3d; 
+    border-radius: 25px;
+    background-color: #9dabbb4d;
+    width: fit-content;
+    height: fit-content;
+    font-weight: 700;
+    font-size: 14px;
+    color: white;
+}
+
+.Main{
+    display: flex;
+    flex-direction: row;
+    gap: 2%;
+    font-weight: 700;
+    font-size: 14px;
+    color: white;
+
+}
+
+.Intractive-Side{
+    display: flex;
+    flex-direction: column;
+    width: 49%;
+    margin: 15px;
+    gap: 25px;
+    font-weight: 700;
+    font-size: 14px;
+    color: white;
+}
+
+.Adding-Place{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    border: 1px #9dabbb63 solid;
+    padding: 25px;
+    border-radius: 15px;
+    font-weight: 700;
+    font-size: 14px;
+    color: white;
+}
+
+.Detailes{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    border: 1px #9dabbb63 solid;
+    padding: 25px;
+    border-radius: 15px;
+    font-weight: 700;
+    font-size: 14px;
+    color: white;
+
+}
+
+.Sub-Container{
+    background-color: #838ea420;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    border: 1px #9dabbb63 solid;
+    padding: 25px;
+    border-radius: 15px;
+    font-weight: 700;
+    font-size: 14px;
+    color: white;
+}
+
+hr{
+    width: 100%;
+    border: none;
+    height: 3px;
+    background-color: rgba(186, 186, 186, 0.5);
+    margin-top: 0px;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.Types-Num, .Total , .Paid-Num , .Change{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 700;
+    font-size: 14px;
+    color: white;
+}
+
+.Total{
+    background-color: white;
+    border-radius: 15px;
+    padding: 15px;
+    font-weight: 700;
+    font-size: 14px;
+    color: white;
+}
+
+#sel-med,#sel-count{
+    background-color: #838ea464;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    color: white;
+    font-size: 15px;
+} 
+
+#add-button{
+    background-color: #1A4CDA;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+    
+}
+
+#add-button:hover{
+    transform: scale(1.01);
+    box-shadow: 0 0 15px rgba(193, 191, 191, 0.372);
+    cursor: pointer;
+}
+
+.Total{
+    background-color: #838ea420;
+}
+
+.Paid-Num input {
+    width: 130px;
+    padding: 10px;
+    border: 2px solid #9dabbb11;
+    border-radius: 10px;
+    background-color: #838ea420;
+    text-align: center; 
+    box-sizing: border-box; 
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+#Accept{
+    background-color: rgba(10, 249, 10, 0.529);
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+    
+}
+
+#Accept:hover{
+    transform: scale(1.01);
+    box-shadow: 0 0 15px rgba(193, 191, 191, 0.372);
+    cursor: pointer;
+}
+
+#Delete{
+    background-color: rgba(249, 10, 10, 0.749);
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+    
+}
+
+#Delete:hover{
+    transform: scale(1.01);
+    box-shadow: 0 0 15px rgba(193, 191, 191, 0.372);
+    cursor: pointer;
+}
+
+.Detailes-Side{
+    display: flex;
+    flex-direction: column;
+    width: 49%;
+    margin: 25px;
+    font-weight: 700;
+    font-size: 14px;
+    color: white;
+}
+
+
